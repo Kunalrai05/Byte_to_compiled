@@ -18,6 +18,22 @@ Every episode is self-contained and comes equipped with:
 | **01** | [**Lilium Orientalis**](01_lilium_orientalis/) | Procedural 3D blooming Oriental Lily with cubic Bézier spines, Bishop parallel transport frames, organic subsurface scattering (SSS), and scientific HUD telemetry. | `ModernGL`, `Pygame`, `NumPy`, `OpenCV` | ✅ Available |
 | **02** | [**Prunus Serrulata (Sakura Tree)**](02_cherry_blossom/) | Japanese Cherry Blossom Tree growing on a green meadow at evening dusk with Moyogi bonsai splines, setting sun, twilight stars, branch sway, and falling petals (*Hanafubuki*). | `ModernGL`, `Pygame`, `NumPy`, `OpenCV` | 🌸 Available |
 | **03** | [**Diamond Engagement Ring**](03_diamond_ring/) | 3D Solitaire Diamond Ring rendered as a monochrome Black & White matrix of pixelated binary digits (`0`, `1`) and coded keywords (`def`, `vec`, `gem`, `void`, `{}`) with bottom-to-top materialization, concentric halo shockwave burst, and continuous 3D rotation. | `ModernGL`, `Pygame`, `NumPy`, `OpenCV` | 💍 Available |
+| **04** | [**Victor Von Doom**](04_doomsday_incursion/) | Dual-pass GLSL simulation featuring Victor Von Doom's exact outstretched-arms silhouette with bottom-to-top binary code materialization, interval-blinking emerald-green eyes, falling rain, and a colossal `"DOOM"` backdrop built from flickering, swapping `0` and `1` binary digits revealing top-to-bottom. | `ModernGL`, `Pygame`, `NumPy`, `OpenCV`, `Pillow` | 🟢 Available |
+| **05** | [**Doctor Doom Hand-Tracking AR**](05_doom_hand_portal/) | Real-time MediaPipe 2-hand gesture recognition & webcam AR: open palms summon rotating neon-green eldritch runic mandalas, and a two-hand opposing L-frame gesture opens a perspective-warped neon-green portal playing a Doctor Doom throne clip in real time. | `OpenCV`, `MediaPipe`, `Pygame`, `NumPy` | 🖐️ Available |
+
+---
+
+## 📁 Project Directory
+
+```text
+Byte_to_compiled/
+├── 01_lilium_orientalis/       # Ep 01: Procedural 3D Oriental Lily
+├── 02_cherry_blossom/          # Ep 02: Procedural Japanese Sakura Tree
+├── 03_diamond_ring/            # Ep 03: Monochrome Coded & Binary Diamond Ring
+├── 04_doomsday_incursion/      # Ep 04: Victor Von Doom Binary Matrix
+├── 05_doom_hand_portal/        # Ep 05: Doctor Doom Hand-Tracking AR Portal
+└── README.md
+```
 
 ---
 
@@ -31,8 +47,45 @@ git clone https://github.com/Kunalrai05/Byte_to_compiled.git
 cd Byte_to_compiled
 
 # Install dependencies
-pip install moderngl moderngl-window pygame numpy opencv-python pillow scipy
+pip install moderngl moderngl-window pygame numpy opencv-python pillow scipy mediapipe
 ```
+
+---
+
+## 🖐️ Episode 05: Doctor Doom Hand-Tracking AR (OpenCV + MediaPipe + Pygame)
+
+### Full Laptop Screen Interactive Run:
+```bash
+cd 05_doom_hand_portal
+python doom_hand_tracker.py
+```
+* **Hand Gestures:**
+  * `Closed Fists`: Clean mirrored webcam feed
+  * `Open Palms`: Rotating neon-green eldritch runic mandalas locked to each palm
+  * `Two-Hand L-Frame`: Stretches, widens, and tilts a glowing neon-green rectangular portal playing the Doctor Doom throne clip inside
+* **Optional Flags:** `--windowed`, `--video path/to/clip.mp4`, `--camera 0`
+* **Interactive Controls:**
+  * `F`: Toggle Fullscreen / Windowed
+  * `D`: Toggle MediaPipe hand landmark debug skeleton
+  * `ESC` / `Q`: Quit
+
+
+---
+
+## 🟢 Episode 04: Victor Von Doom (Binary Matrix & Dual-Pass GLSL Engine)
+
+### Full Laptop Screen Interactive Run:
+```bash
+cd 04_doomsday_incursion
+python generate_doomsday_incursion.py
+```
+* **Interactive Controls:**
+  * `Spacebar`: Pause / Resume simulation
+  * `R`: Replay simulation from $0.0\text{s}$
+  * `[` / `]`: Adjust playback speed ($0.2\times$ to $3.0\times$)
+  * `F`: Toggle Fullscreen / Windowed (`1536x864`)
+  * `ESC` / `Q`: Quit
+
 
 ---
 
